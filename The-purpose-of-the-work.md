@@ -1,0 +1,1 @@
+A comparative analysis of different algorithms of digital marking. Necessary to make selection of the most effective existing algorithm and search for possible modifications, it provides improved resistance to digital processing and compression of the original image.
