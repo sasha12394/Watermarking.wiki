@@ -10,3 +10,6 @@ A digital watermark is a kind of marker covertly embedded in a noise-tolerant si
    ![Example digital watermark](http://www.mobile-review.com/mp3/articles/2006/image/drm/watermark.jpg)
 
 [The purpose of the work](The purpose of the work)
+[Main facts work](Main facts work)
+[Conclusion](Conclusion)
+[Literature and technical publications](Literature and technical publications)
