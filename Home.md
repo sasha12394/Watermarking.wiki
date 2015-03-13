@@ -2,7 +2,7 @@
 
 ### _**Comparative analysis of algorithms of digital marking**_
 
-At all times, there was a problem of copyright protection, and even more so in our time, with the emergence of technologies, this problem has become more popular at times. The fight against illegal copying and distribution of personal data takes place in various ways. The most popular and most effective method is digital steganography. It consists in the digital marking (DM), that is the object of embedding some protection tags with no loss of information that will allow at any time to determine who owns the copyright on a particular product. This label is called a _digital watermark_ (DWM).
+At all times, there was a problem of copyright protection, and even more in our time. With the emergence of technologies, this problem has become more popular at times. Fight against illegal copying and distribution of personal data takes place in various ways. The most popular and most effective method is digital steganography. It consists in the digital marking (DM), that is the object of embedding some protection tags without loss of information that at any time will allow to determine who owns the copyright on a particular product. This label is called a _digital watermark_ (DWM).
 
 ### **Digital watermarking**
 
